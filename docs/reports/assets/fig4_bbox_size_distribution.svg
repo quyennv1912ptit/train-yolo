@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="420" viewBox="0 0 780 420">
+<rect width="780" height="420" fill="#FFFFFF"/>
+<style>text { font-family: 'Segoe UI', 'DejaVu Sans', Arial, sans-serif; fill: #0F172A; }</style>
+<text x="390.0" y="28" text-anchor="middle" font-size="16" font-weight="700">Hình 4. Phân bố kích thước Bounding Box theo Nguồn × Split (ngưỡng nội bộ Builder)</text>
+<text x="390.0" y="48" text-anchor="middle" font-size="11.5" fill="#475569">Small: diện tích chuẩn hóa &lt; 1% | Medium: 1% – &lt; 10% | Large: ≥ 10% (không phải ngưỡng COCO AP)</text>
+<text x="130" y="105.5" text-anchor="end" font-size="12" font-weight="600">chirla/train</text>
+<rect x="140.0" y="87.5" width="92.1" height="28" fill="#0EA5E9"/>
+<rect x="232.1" y="87.5" width="476.4" height="28" fill="#10B981"/>
+<rect x="708.6" y="87.5" width="36.4" height="28" fill="#F59E0B"/>
+<text x="186.1" y="105.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">15.2%</text>
+<text x="470.3" y="105.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">78.8%</text>
+<text x="726.8" y="105.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">6.0%</text>
+<text x="130" y="152.5" text-anchor="end" font-size="12" font-weight="600">chirla/val</text>
+<rect x="140.0" y="134.5" width="41.6" height="28" fill="#0EA5E9"/>
+<rect x="181.6" y="134.5" width="521.0" height="28" fill="#10B981"/>
+<rect x="702.6" y="134.5" width="42.4" height="28" fill="#F59E0B"/>
+<text x="442.1" y="152.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">86.1%</text>
+<text x="723.8" y="152.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">7.0%</text>
+<text x="130" y="199.5" text-anchor="end" font-size="12" font-weight="600">chirla/test</text>
+<rect x="140.0" y="181.5" width="74.7" height="28" fill="#0EA5E9"/>
+<rect x="214.7" y="181.5" width="500.1" height="28" fill="#10B981"/>
+<rect x="714.9" y="181.5" width="30.1" height="28" fill="#F59E0B"/>
+<text x="177.4" y="199.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">12.4%</text>
+<text x="464.8" y="199.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">82.7%</text>
+<text x="130" y="246.5" text-anchor="end" font-size="12" font-weight="600">wisenet/train</text>
+<rect x="140.0" y="228.5" width="272.1" height="28" fill="#0EA5E9"/>
+<rect x="412.1" y="228.5" width="318.4" height="28" fill="#10B981"/>
+<rect x="730.5" y="228.5" width="14.5" height="28" fill="#F59E0B"/>
+<text x="276.1" y="246.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">45.0%</text>
+<text x="571.3" y="246.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">52.6%</text>
+<text x="130" y="293.5" text-anchor="end" font-size="12" font-weight="600">wisenet/val</text>
+<rect x="140.0" y="275.5" width="202.8" height="28" fill="#0EA5E9"/>
+<rect x="342.8" y="275.5" width="395.6" height="28" fill="#10B981"/>
+<rect x="738.4" y="275.5" width="6.6" height="28" fill="#F59E0B"/>
+<text x="241.4" y="293.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">33.5%</text>
+<text x="540.6" y="293.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">65.4%</text>
+<text x="130" y="340.5" text-anchor="end" font-size="12" font-weight="600">wisenet/test</text>
+<rect x="140.0" y="322.5" width="210.9" height="28" fill="#0EA5E9"/>
+<rect x="350.9" y="322.5" width="352.3" height="28" fill="#10B981"/>
+<rect x="703.2" y="322.5" width="41.8" height="28" fill="#F59E0B"/>
+<text x="245.4" y="340.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">34.9%</text>
+<text x="527.0" y="340.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">58.2%</text>
+<text x="724.1" y="340.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">6.9%</text>
+<text x="140.0" y="378" text-anchor="middle" font-size="11" fill="#475569">0%</text>
+<text x="261.0" y="378" text-anchor="middle" font-size="11" fill="#475569">20%</text>
+<text x="382.0" y="378" text-anchor="middle" font-size="11" fill="#475569">40%</text>
+<text x="503.0" y="378" text-anchor="middle" font-size="11" fill="#475569">60%</text>
+<text x="624.0" y="378" text-anchor="middle" font-size="11" fill="#475569">80%</text>
+<text x="745.0" y="378" text-anchor="middle" font-size="11" fill="#475569">100%</text>
+<rect x="140" y="394" width="12" height="12" fill="#0EA5E9"/><text x="158" y="404" font-size="11.5">Small (&lt;1%)</text>
+<rect x="270" y="394" width="12" height="12" fill="#10B981"/><text x="288" y="404" font-size="11.5">Medium (1%–&lt;10%)</text>
+<rect x="440" y="394" width="12" height="12" fill="#F59E0B"/><text x="458" y="404" font-size="11.5">Large (≥10%)</text>
+</svg>

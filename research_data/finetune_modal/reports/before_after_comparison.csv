@@ -1,0 +1,4 @@
+model,baseline_map50_95,finetuned_map50_95,delta_abs,delta_rel_pct,baseline_macro_50_50,finetuned_macro_50_50,delta_macro_abs,baseline_precision,finetuned_precision,baseline_recall,finetuned_recall,finetuned_map50
+YOLOV8N,0.5659,0.627912,0.062012,10.96,0.5242,0.59171,0.06751,0.9059,0.853666,0.7548,0.880485,0.871814
+YOLOV8M,0.7144,0.7236,0.0092,1.29,0.6251,0.650725,0.025625,0.9049,0.896758,0.8939,0.891737,0.92411
+YOLOV8X,0.7585,0.737334,-0.021166,-2.79,0.6517,0.659357,0.007657,0.9431,0.898211,0.8874,0.915619,0.929405

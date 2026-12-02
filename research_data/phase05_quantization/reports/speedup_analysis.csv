@@ -1,0 +1,7 @@
+model_id,comparison,ref_precision,cand_precision,e2e_speedup,forward_speedup,e2e_latency_change_pct,e2e_fps_change_pct,size_change_pct,vram_change_pct,combined_map50_95_delta_abs,chirla_map50_95_delta_abs,wisenet_map50_95_delta_abs,macro_50_50_delta_abs
+FT-M,pt_fp32_to_trt_fp16,pytorch_fp32,trt_fp16,2.5508,5.4766,-60.8,155.11,213.25,-96.09,-0.009597,-0.012248,0.000687,-0.00578
+FT-M,pt_fp32_to_trt_int8,pytorch_fp32,trt_int8,2.9981,9.014,-66.65,199.84,4.65,-92.57,-0.021312,-0.025248,-0.002331,-0.013789
+FT-M,trt_fp16_to_trt_int8,trt_fp16,trt_int8,1.1753,1.6459,-14.92,17.53,-66.59,89.73,-0.011715,-0.013,-0.003018,-0.008009
+FT-X,pt_fp32_to_trt_fp16,pytorch_fp32,trt_fp16,1.71,2.7098,-41.52,71.0,119.49,-98.38,-0.006744,-0.008151,-0.000452,-0.004302
+FT-X,pt_fp32_to_trt_int8,pytorch_fp32,trt_int8,2.798,5.3543,-64.26,179.79,-29.02,-98.38,-0.003964,-0.006006,0.002664,-0.001671
+FT-X,trt_fp16_to_trt_int8,trt_fp16,trt_int8,1.6362,1.9759,-38.88,63.62,-67.66,0.0,0.00278,0.002145,0.003116,0.002631

@@ -1,0 +1,4 @@
+model,stage_completed,physical_batch,accumulate,stage_b_epochs_ran,best_val_selection_score,test_combined_map50_95,test_chirla_map50_95,test_wisenet_map50_95,e2e_fps,peak_vram_mb,duration_minutes,selected_checkpoint
+yolov8n,Stage A + Stage B,32,1,36,0.644301,0.627912,0.672287,0.511133,88.87,64.68,73.79,/runs/models/yolov8n/best.pt
+yolov8m,Stage A + Stage B,16,2,15,0.693219,0.7236,0.782516,0.518934,64.36,453.16,71.14,/runs/models/yolov8m/best.pt
+yolov8x,Stage A + Stage B,8,4,34,0.700478,0.737334,0.800423,0.51829,53.24,1134.5,343.19,/runs/models/yolov8x/best.pt

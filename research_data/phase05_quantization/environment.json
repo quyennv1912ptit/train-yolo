@@ -1,0 +1,1 @@
+{"cuda_version": "13.2", "cv2": "5.1.0", "gpu_name": "NVIDIA L4", "gpu_vram_gb": 22.08, "numpy": "2.5.5", "platform": "Linux-4.19.0-gvisor-x86_64-with-glibc2.41", "python": "3.12.16", "runtime": "Modal", "tensorrt": "11.5.0.63", "torch": "2.15.0+cu132", "ultralytics": "8.4.220"}

@@ -1,0 +1,1 @@
+{"classes": [0], "device": 0, "half": false, "imgsz": 640, "precision": "FP32", "seed": 42, "single_cls": false, "speed_batch": 1, "speed_repeats": 2, "speed_warmup": 20, "tta": false, "val_conf": 0.001, "val_iou": 0.7, "vis_conf": 0.25}

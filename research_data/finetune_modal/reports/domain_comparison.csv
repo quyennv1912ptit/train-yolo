@@ -1,0 +1,4 @@
+model,chirla_before,chirla_after,chirla_delta_abs,chirla_delta_rel_pct,wisenet_before,wisenet_after,wisenet_delta_abs,wisenet_delta_rel_pct
+YOLOV8N,0.6524,0.672287,0.019887,3.05,0.3959,0.511133,0.115233,29.11
+YOLOV8M,0.8518,0.782516,-0.069284,-8.13,0.3985,0.518934,0.120434,30.22
+YOLOV8X,0.9002,0.800423,-0.099777,-11.08,0.4031,0.51829,0.11519,28.58

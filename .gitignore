@@ -1,0 +1,37 @@
+# Environments & caches
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.cache
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env*
+
+# Large data, videos, archives & model binaries (never commit to Git)
+*.avi
+*.mp4
+*.jpg
+*.jpeg
+*.zip
+*.tar
+*.gz
+*.7z
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.bin
+*.safetensors
+
+# Local builder outputs, approval evidence & dataset-frame derivatives
+/source_review.json
+/visual_review.json
+/cw_builder/
+/cw-source-scratch/
+/dataset/
+/result/
+research_data/*/predictions/

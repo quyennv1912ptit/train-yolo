@@ -1,0 +1,6 @@
+path: /content/baseline_yolov8/subsets
+train: /content/baseline_yolov8/subsets/val_wisenet.txt
+val: /content/baseline_yolov8/subsets/val_wisenet.txt
+test: /content/baseline_yolov8/subsets/val_wisenet.txt
+names:
+  0: person

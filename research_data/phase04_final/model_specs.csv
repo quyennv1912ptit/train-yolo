@@ -1,0 +1,7 @@
+checkpoint_path,family,gpu,imgsz,model_id,nc,parameters,precision,sha256,type,ultralytics,weights_mb
+/runs/weights_cache/yolov8n.pt,YOLOv8n,NVIDIA L4,640,B-N,80,3157200,FP32,f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36,Pretrained,8.4.220,6.25
+/runs/models/yolov8n/best.pt,YOLOv8n,NVIDIA L4,640,FT-N,1,3138003,FP32,c9748d11f106795c9d11667bfda895d19dfa5fcb9de1efd734b7ea361449b835,Fine-tuned,8.4.220,6.19
+/runs/weights_cache/yolov8m.pt,YOLOv8m,NVIDIA L4,640,B-M,80,25902640,FP32,5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5,Pretrained,8.4.220,49.72
+/runs/models/yolov8m/best.pt,YOLOv8m,NVIDIA L4,640,FT-M,1,25856899,FP32,ac93a4e084f210ecc28ed45add8bd248d59fb3d757b8cbe85160fa6b31d671c3,Fine-tuned,8.4.220,49.6
+/runs/weights_cache/yolov8x.pt,YOLOv8x,NVIDIA L4,640,B-X,80,68229648,FP32,3df4ada6b4dad6d657868f2fdf7faecfb34dcfccf3a25c4b82079064718524c8,Pretrained,8.4.220,130.55
+/runs/models/yolov8x/best.pt,YOLOv8x,NVIDIA L4,640,FT-X,1,68153571,FP32,c4c772901229bf84f7aa0ed82b660adf02613abb67352889fad01d4145cfc125,Fine-tuned,8.4.220,130.37

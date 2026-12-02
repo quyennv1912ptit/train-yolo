@@ -1,0 +1,6 @@
+path: /content/baseline_yolov8/subsets
+train: /content/baseline_yolov8/subsets/test_combined.txt
+val: /content/baseline_yolov8/subsets/test_combined.txt
+test: /content/baseline_yolov8/subsets/test_combined.txt
+names:
+  0: person

@@ -1,0 +1,11 @@
+variant_id,model_id,precision,source_phase,combined_map50_95,macro_50_50_map50_95,wisenet_map50_95,e2e_mean_ms,e2e_fps,peak_vram_allocated_mb,artifact_mb,pareto_combined_latency,dominated_by_combined,pareto_macro_latency,dominated_by_macro,pareto_wisenet_latency,pareto_3d_macro_latency_vram
+B-N::pytorch_fp32,B-N,pytorch_fp32,Phase04_L4_FP32,0.565938,0.524228,0.396019,11.484,87.08,50.84,6.25,False,FT-N::pytorch_fp32;FT-M::trt_fp16;FT-M::trt_int8;FT-X::trt_fp16;FT-X::trt_int8,False,FT-N::pytorch_fp32;FT-M::trt_fp16;FT-M::trt_int8;FT-X::trt_fp16;FT-X::trt_int8,False,False
+FT-N::pytorch_fp32,FT-N,pytorch_fp32,Phase04_L4_FP32,0.628001,0.591733,0.511075,11.478,87.12,50.82,6.19,False,FT-M::trt_fp16;FT-M::trt_int8;FT-X::trt_fp16;FT-X::trt_int8,False,FT-M::trt_fp16;FT-M::trt_int8;FT-X::trt_fp16;FT-X::trt_int8,False,False
+B-M::pytorch_fp32,B-M,pytorch_fp32,Phase04_L4_FP32,0.714432,0.625292,0.398767,13.678,73.11,275.23,49.72,False,FT-X::trt_fp16;FT-X::trt_int8,False,FT-M::trt_fp16;FT-M::trt_int8;FT-X::trt_fp16;FT-X::trt_int8,False,False
+FT-M::pytorch_fp32,FT-M,pytorch_fp32,Phase04_L4_FP32,0.7236,0.650725,0.518934,14.226,70.29,273.63,49.6,False,FT-X::trt_fp16;FT-X::trt_int8,False,FT-X::trt_fp16;FT-X::trt_int8,False,False
+B-X::pytorch_fp32,B-X,pytorch_fp32,Phase04_L4_FP32,0.758484,0.651714,0.403166,18.287,54.68,659.1,130.55,True,,False,FT-X::trt_fp16;FT-X::trt_int8,False,False
+FT-X::pytorch_fp32,FT-X,pytorch_fp32,Phase04_L4_FP32,0.737334,0.659357,0.51829,18.352,54.49,660.58,130.37,False,B-X::pytorch_fp32,True,,False,True
+FT-M::trt_fp16,FT-M,trt_fp16,Phase05_L4_TRT,0.714003,0.644945,0.519621,5.577,179.32,10.71,155.37,True,,True,,True,True
+FT-M::trt_int8,FT-M,trt_int8,Phase05_L4_TRT,0.702288,0.636936,0.516603,4.745,210.76,20.32,51.908,True,,True,,True,True
+FT-X::trt_fp16,FT-X,trt_fp16,Phase05_L4_TRT,0.73059,0.655055,0.517838,10.732,93.18,10.71,286.153,False,FT-X::trt_int8,False,FT-X::trt_int8,False,False
+FT-X::trt_int8,FT-X,trt_int8,Phase05_L4_TRT,0.73337,0.657686,0.520954,6.559,152.46,10.71,92.531,True,,True,,True,True

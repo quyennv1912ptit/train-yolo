@@ -1,0 +1,4 @@
+status,cache_key,model,gpu,imgsz,batch,precision,n_images,forward_mean_ms,forward_median_ms,forward_p95_ms,forward_fps,e2e_mean_ms,e2e_median_ms,e2e_p90_ms,e2e_p95_ms,e2e_fps,peak_vram_mb
+PASS,fd0f8b724c29920e3ff72dc929928bd16505790280b035c4cee411580737d1e9,yolov8n.pt,Tesla T4,640,1,FP32,200,9.203,7.811,14.125,108.66,11.005,10.604,12.319,14.068,90.87,56.81
+PASS,542828e96444ed2213f73ae7b0f6935cd9ea1cb86b327bec1d123287f034bbfb,yolov8m.pt,Tesla T4,640,1,FP32,200,22.605,22.598,23.057,44.24,20.933,20.593,23.022,23.625,47.77,269.37
+PASS,34eb71145ab94d646709f9495cde3f7108355f887551c04769bf40218bcb8bef,yolov8x.pt,Tesla T4,640,1,FP32,200,63.976,64.13,64.888,15.63,54.042,54.507,56.415,57.113,18.5,642.12

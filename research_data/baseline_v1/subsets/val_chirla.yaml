@@ -1,0 +1,6 @@
+path: /content/baseline_yolov8/subsets
+train: /content/baseline_yolov8/subsets/val_chirla.txt
+val: /content/baseline_yolov8/subsets/val_chirla.txt
+test: /content/baseline_yolov8/subsets/val_chirla.txt
+names:
+  0: person

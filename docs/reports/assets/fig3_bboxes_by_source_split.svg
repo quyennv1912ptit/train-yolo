@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440">
+<rect width="760" height="440" fill="#FFFFFF"/>
+<style>text { font-family: 'Segoe UI', 'DejaVu Sans', Arial, sans-serif; fill: #0F172A; }</style>
+<text x="380.0" y="30" text-anchor="middle" font-size="16" font-weight="700">Hình 3. Tổng số Bounding Box và mật độ (box/ảnh) theo Split và Nguồn</text>
+<text x="380.0" y="50" text-anchor="middle" font-size="12" fill="#475569">Tổng: 56.493 bbox (CHIRLA: 44.854 | WiseNET: 11.639) — Trung bình toàn tập: 2,63 box/ảnh</text>
+<line x1="85" y1="370.0" x2="725" y2="370.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="75" y="374.0" text-anchor="end" font-size="11" fill="#475569">0</text>
+<line x1="85" y1="320.8" x2="725" y2="320.8" stroke="#E2E8F0" stroke-width="1"/>
+<text x="75" y="324.8" text-anchor="end" font-size="11" fill="#475569">8.000</text>
+<line x1="85" y1="271.7" x2="725" y2="271.7" stroke="#E2E8F0" stroke-width="1"/>
+<text x="75" y="275.7" text-anchor="end" font-size="11" fill="#475569">16.000</text>
+<line x1="85" y1="222.5" x2="725" y2="222.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="75" y="226.5" text-anchor="end" font-size="11" fill="#475569">24.000</text>
+<line x1="85" y1="173.3" x2="725" y2="173.3" stroke="#E2E8F0" stroke-width="1"/>
+<text x="75" y="177.3" text-anchor="end" font-size="11" fill="#475569">32.000</text>
+<line x1="85" y1="124.2" x2="725" y2="124.2" stroke="#E2E8F0" stroke-width="1"/>
+<text x="75" y="128.2" text-anchor="end" font-size="11" fill="#475569">40.000</text>
+<line x1="85" y1="75.0" x2="725" y2="75.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="75" y="79.0" text-anchor="end" font-size="11" fill="#475569">48.000</text>
+<line x1="85" y1="75" x2="85" y2="370" stroke="#475569" stroke-width="1.2"/>
+<line x1="85" y1="370" x2="725" y2="370" stroke="#475569" stroke-width="1.2"/>
+<text x="20" y="222.5" text-anchor="middle" font-size="12" font-weight="600" transform="rotate(-90 20 222.5)">Số lượng Bounding Box</text>
+<rect x="136.7" y="158.8" width="110" height="211.2" fill="#2563EB" rx="2"/>
+<rect x="136.7" y="103.5" width="110" height="55.3" fill="#D97706" rx="2"/>
+<text x="191.7" y="268.4" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">34.365</text>
+<text x="191.7" y="135.2" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">8.996</text>
+<text x="191.7" y="95.5" text-anchor="middle" font-size="11.5" font-weight="700">43.361 (2.59 b/ảnh)</text>
+<text x="191.7" y="392" text-anchor="middle" font-size="12" font-weight="600">Train (43.361 box)</text>
+<rect x="350.0" y="335.8" width="110" height="34.2" fill="#2563EB" rx="2"/>
+<rect x="350.0" y="327.9" width="110" height="7.9" fill="#D97706" rx="2"/>
+<text x="405.0" y="356.9" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">5.568</text>
+<text x="405.0" y="319.9" text-anchor="middle" font-size="11.5" font-weight="700">6.851 (2.51 b/ảnh)</text>
+<text x="405.0" y="392" text-anchor="middle" font-size="12" font-weight="600">Validation (6.851 box)</text>
+<rect x="563.3" y="339.8" width="110" height="30.2" fill="#2563EB" rx="2"/>
+<rect x="563.3" y="331.4" width="110" height="8.4" fill="#D97706" rx="2"/>
+<text x="618.3" y="358.9" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">4.921</text>
+<text x="618.3" y="323.4" text-anchor="middle" font-size="11.5" font-weight="700">6.281 (3.15 b/ảnh)</text>
+<text x="618.3" y="392" text-anchor="middle" font-size="12" font-weight="600">Test (6.281 box)</text>
+<rect x="520" y="82" width="14" height="14" fill="#2563EB" rx="2"/><text x="540" y="93" font-size="12">CHIRLA (44.854 bbox)</text>
+<rect x="520" y="104" width="14" height="14" fill="#D97706" rx="2"/><text x="540" y="115" font-size="12">WiseNET (11.639 bbox)</text>
+</svg>

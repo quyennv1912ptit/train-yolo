@@ -1,0 +1,8 @@
+chirla:
+  train: [seq_000, seq_004, seq_007, seq_020, seq_024, seq_026]
+  val: [seq_002, seq_025]
+  test: [seq_001, seq_006]
+wisenet:
+  train: [set_1, set_4, set_5, set_6, set_7, set_8, set_9]
+  val: [set_2, set_10]
+  test: [set_3, set_11]

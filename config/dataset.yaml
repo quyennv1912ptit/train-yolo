@@ -1,0 +1,20 @@
+name: CHIRLA_WiseNET_Person_Detection
+seed: 42
+minimum_spacing_seconds: 0.35
+jpeg_quality: 94
+near_hash_distance: 5
+jpeg_limit_bytes: 15000000000
+reserve_bytes: 1000000000
+max_video_bytes: 4500000000
+max_annotation_bytes: 40000000
+max_frame_pixels: 9000000
+source_overlay_frames: 6
+unknown_train_spacing_seconds: 1.0
+wisenet_train_max_fps: 5.0
+minimum_images_per_source_split: 100
+minimum_eval_images_per_group: 20
+minimum_camera_fraction_per_source_split: 0.5
+minimum_video_fraction_per_source_split: 0.25
+quotas:
+  chirla: {train: 20000, val: 2500, test: 2000}
+  wisenet: {train: 5000, val: 1000, test: 1000}

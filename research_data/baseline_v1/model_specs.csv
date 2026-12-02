@@ -1,0 +1,4 @@
+model,checkpoint,sha256,parameters,weights_mb,gflops,imgsz,precision,gpu
+yolov8n.pt,/content/.yolo_weights/yolov8n.pt,f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36,3157200,6.25,,640,FP32,Tesla T4
+yolov8m.pt,/content/.yolo_weights/yolov8m.pt,5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5,25902640,49.72,,640,FP32,Tesla T4
+yolov8x.pt,/content/.yolo_weights/yolov8x.pt,3df4ada6b4dad6d657868f2fdf7faecfb34dcfccf3a25c4b82079064718524c8,68229648,130.55,,640,FP32,Tesla T4

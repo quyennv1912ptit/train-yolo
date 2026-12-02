@@ -1,0 +1,16 @@
+chirla:
+  repo: bdager/CHIRLA
+  revision: feccdddae600cf897841a5e0b2475ee0668f9ec3
+  license: CC BY 4.0
+  project: https://github.com/bdager/CHIRLA
+  citation: Dominguez-Dager et al. (2025), https://arxiv.org/abs/2502.06681
+wisenet:
+  metadata: https://data.4tu.nl/v2/articles/12714416/versions/1
+  url: https://data.4tu.nl/file/5f790109-8369-4207-a3ee-35174c144483/26102ef7-61ab-4419-be02-58eb0f68f4c0
+  size: 10713417760
+  md5: 57c3035ce10b5d2c9bc7e41572318659
+  etag: '"fdbb928079ff0574e340073171a9f05c-10"'
+  license: CC0 in 4TU metadata; CC BY-NC-SA 4.0 in archive, not officially resolved
+  project: http://wisenet.checksem.fr/
+  citation: Marroquin, Dubois and Nicolle (2019), https://doi.org/10.4121/uuid:c1fb5962-e939-4c51-bfd5-eac6f2935d44
+  paper: https://doi.org/10.3233/SW-180298

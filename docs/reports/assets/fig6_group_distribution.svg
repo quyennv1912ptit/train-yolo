@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470">
+<rect width="960" height="470" fill="#FFFFFF"/>
+<style>text { font-family: 'Segoe UI', 'DejaVu Sans', Arial, sans-serif; fill: #0F172A; }</style>
+<text x="480.0" y="28" text-anchor="middle" font-size="16" font-weight="700">Hình 6. Phân bố số ảnh được chọn theo Recording Group (CHIRLA 10 sequences &amp; WiseNET 11 sets)</text>
+<text x="480.0" y="48" text-anchor="middle" font-size="11.5" fill="#475569">Màu sắc biểu diễn phân tập cố định (Group Split): Xanh dương = Train | Xanh ngọc = Val | Đỏ = Test</text>
+<text x="270.0" y="71" text-anchor="middle" font-size="12.5" font-weight="700">CHIRLA — 10 Sequences (tổng 17.206 ảnh)</text>
+<line x1="65" y1="378.0" x2="475" y2="378.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="59" y="382.0" text-anchor="end" font-size="10" fill="#475569">0</text>
+<line x1="65" y1="304.8" x2="475" y2="304.8" stroke="#E2E8F0" stroke-width="1"/>
+<text x="59" y="308.8" text-anchor="end" font-size="10" fill="#475569">800</text>
+<line x1="65" y1="231.5" x2="475" y2="231.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="59" y="235.5" text-anchor="end" font-size="10" fill="#475569">1.600</text>
+<line x1="65" y1="158.2" x2="475" y2="158.2" stroke="#E2E8F0" stroke-width="1"/>
+<text x="59" y="162.2" text-anchor="end" font-size="10" fill="#475569">2.400</text>
+<line x1="65" y1="85.0" x2="475" y2="85.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="59" y="89.0" text-anchor="end" font-size="10" fill="#475569">3.200</text>
+<line x1="65" y1="85" x2="65" y2="378" stroke="#475569" stroke-width="1.2"/>
+<line x1="65" y1="378" x2="475" y2="378" stroke="#475569" stroke-width="1.2"/>
+<rect x="72.8" y="156.2" width="25.4" height="221.8" fill="#1D4ED8" rx="2"/>
+<text x="85.5" y="151.2" text-anchor="middle" font-size="9.5" font-weight="700">2.422</text>
+<text x="85.5" y="394" text-anchor="middle" font-size="9.5" font-weight="600">s000</text>
+<text x="85.5" y="408" text-anchor="middle" font-size="8.5" fill="#1D4ED8">TR</text>
+<rect x="113.8" y="304.2" width="25.4" height="73.8" fill="#DC2626" rx="2"/>
+<text x="126.5" y="299.2" text-anchor="middle" font-size="9.5" font-weight="700">806</text>
+<text x="126.5" y="394" text-anchor="middle" font-size="9.5" font-weight="600">s001</text>
+<text x="126.5" y="408" text-anchor="middle" font-size="8.5" fill="#DC2626">TE</text>
+<rect x="154.8" y="268.0" width="25.4" height="110.0" fill="#0D9488" rx="2"/>
+<text x="167.5" y="263.0" text-anchor="middle" font-size="9.5" font-weight="700">1.201</text>
+<text x="167.5" y="394" text-anchor="middle" font-size="9.5" font-weight="600">s002</text>
+<text x="167.5" y="408" text-anchor="middle" font-size="8.5" fill="#0D9488">VA</text>
+<rect x="195.8" y="154.9" width="25.4" height="223.1" fill="#1D4ED8" rx="2"/>
+<text x="208.5" y="149.9" text-anchor="middle" font-size="9.5" font-weight="700">2.437</text>
+<text x="208.5" y="394" text-anchor="middle" font-size="9.5" font-weight="600">s004</text>
+<text x="208.5" y="408" text-anchor="middle" font-size="8.5" fill="#1D4ED8">TR</text>
+<rect x="236.8" y="314.2" width="25.4" height="63.8" fill="#DC2626" rx="2"/>
+<text x="249.5" y="309.2" text-anchor="middle" font-size="9.5" font-weight="700">697</text>
+<text x="249.5" y="394" text-anchor="middle" font-size="9.5" font-weight="600">s006</text>
+<text x="249.5" y="408" text-anchor="middle" font-size="8.5" fill="#DC2626">TE</text>
+<rect x="277.8" y="231.7" width="25.4" height="146.3" fill="#1D4ED8" rx="2"/>
+<text x="290.5" y="226.7" text-anchor="middle" font-size="9.5" font-weight="700">1.598</text>
+<text x="290.5" y="394" text-anchor="middle" font-size="9.5" font-weight="600">s007</text>
+<text x="290.5" y="408" text-anchor="middle" font-size="8.5" fill="#1D4ED8">TR</text>
+<rect x="318.8" y="142.0" width="25.4" height="236.0" fill="#1D4ED8" rx="2"/>
+<text x="331.5" y="137.0" text-anchor="middle" font-size="9.5" font-weight="700">2.578</text>
+<text x="331.5" y="394" text-anchor="middle" font-size="9.5" font-weight="600">s020</text>
+<text x="331.5" y="408" text-anchor="middle" font-size="8.5" fill="#1D4ED8">TR</text>
+<rect x="359.8" y="207.3" width="25.4" height="170.7" fill="#1D4ED8" rx="2"/>
+<text x="372.5" y="202.3" text-anchor="middle" font-size="9.5" font-weight="700">1.864</text>
+<text x="372.5" y="394" text-anchor="middle" font-size="9.5" font-weight="600">s024</text>
+<text x="372.5" y="408" text-anchor="middle" font-size="8.5" fill="#1D4ED8">TR</text>
+<rect x="400.8" y="287.5" width="25.4" height="90.5" fill="#0D9488" rx="2"/>
+<text x="413.5" y="282.5" text-anchor="middle" font-size="9.5" font-weight="700">988</text>
+<text x="413.5" y="394" text-anchor="middle" font-size="9.5" font-weight="600">s025</text>
+<text x="413.5" y="408" text-anchor="middle" font-size="8.5" fill="#0D9488">VA</text>
+<rect x="441.8" y="138.6" width="25.4" height="239.4" fill="#1D4ED8" rx="2"/>
+<text x="454.5" y="133.6" text-anchor="middle" font-size="9.5" font-weight="700">2.615</text>
+<text x="454.5" y="394" text-anchor="middle" font-size="9.5" font-weight="600">s026</text>
+<text x="454.5" y="408" text-anchor="middle" font-size="8.5" fill="#1D4ED8">TR</text>
+<text x="737.5" y="71" text-anchor="middle" font-size="12.5" font-weight="700">WiseNET — 11 Recording Sets (tổng 4.283 ảnh)</text>
+<line x1="535" y1="378.0" x2="940" y2="378.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="529" y="382.0" text-anchor="end" font-size="10" fill="#475569">0</text>
+<line x1="535" y1="319.4" x2="940" y2="319.4" stroke="#E2E8F0" stroke-width="1"/>
+<text x="529" y="323.4" text-anchor="end" font-size="10" fill="#475569">140</text>
+<line x1="535" y1="260.8" x2="940" y2="260.8" stroke="#E2E8F0" stroke-width="1"/>
+<text x="529" y="264.8" text-anchor="end" font-size="10" fill="#475569">280</text>
+<line x1="535" y1="202.2" x2="940" y2="202.2" stroke="#E2E8F0" stroke-width="1"/>
+<text x="529" y="206.2" text-anchor="end" font-size="10" fill="#475569">420</text>
+<line x1="535" y1="143.6" x2="940" y2="143.6" stroke="#E2E8F0" stroke-width="1"/>
+<text x="529" y="147.6" text-anchor="end" font-size="10" fill="#475569">560</text>
+<line x1="535" y1="85.0" x2="940" y2="85.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="529" y="89.0" text-anchor="end" font-size="10" fill="#475569">700</text>
+<line x1="535" y1="85" x2="535" y2="378" stroke="#475569" stroke-width="1.2"/>
+<line x1="535" y1="378" x2="940" y2="378" stroke="#475569" stroke-width="1.2"/>
+<rect x="542.0" y="202.6" width="22.8" height="175.4" fill="#1D4ED8" rx="2"/>
+<text x="553.4" y="197.6" text-anchor="middle" font-size="9.5" font-weight="700">419</text>
+<text x="553.4" y="394" text-anchor="middle" font-size="9.5" font-weight="600">S1</text>
+<text x="553.4" y="408" text-anchor="middle" font-size="8.5" fill="#1D4ED8">TR</text>
+<rect x="578.8" y="273.8" width="22.8" height="104.2" fill="#0D9488" rx="2"/>
+<text x="590.2" y="268.8" text-anchor="middle" font-size="9.5" font-weight="700">249</text>
+<text x="590.2" y="394" text-anchor="middle" font-size="9.5" font-weight="600">S2</text>
+<text x="590.2" y="408" text-anchor="middle" font-size="8.5" fill="#0D9488">VA</text>
+<rect x="615.6" y="281.3" width="22.8" height="96.7" fill="#DC2626" rx="2"/>
+<text x="627.0" y="276.3" text-anchor="middle" font-size="9.5" font-weight="700">231</text>
+<text x="627.0" y="394" text-anchor="middle" font-size="9.5" font-weight="600">S3</text>
+<text x="627.0" y="408" text-anchor="middle" font-size="8.5" fill="#DC2626">TE</text>
+<rect x="652.5" y="235.3" width="22.8" height="142.7" fill="#1D4ED8" rx="2"/>
+<text x="663.9" y="230.3" text-anchor="middle" font-size="9.5" font-weight="700">341</text>
+<text x="663.9" y="394" text-anchor="middle" font-size="9.5" font-weight="600">S4</text>
+<text x="663.9" y="408" text-anchor="middle" font-size="8.5" fill="#1D4ED8">TR</text>
+<rect x="689.3" y="167.5" width="22.8" height="210.5" fill="#1D4ED8" rx="2"/>
+<text x="700.7" y="162.5" text-anchor="middle" font-size="9.5" font-weight="700">503</text>
+<text x="700.7" y="394" text-anchor="middle" font-size="9.5" font-weight="600">S5</text>
+<text x="700.7" y="408" text-anchor="middle" font-size="8.5" fill="#1D4ED8">TR</text>
+<rect x="726.1" y="137.3" width="22.8" height="240.7" fill="#1D4ED8" rx="2"/>
+<text x="737.5" y="132.3" text-anchor="middle" font-size="9.5" font-weight="700">575</text>
+<text x="737.5" y="394" text-anchor="middle" font-size="9.5" font-weight="600">S6</text>
+<text x="737.5" y="408" text-anchor="middle" font-size="8.5" fill="#1D4ED8">TR</text>
+<rect x="762.9" y="171.2" width="22.8" height="206.8" fill="#1D4ED8" rx="2"/>
+<text x="774.3" y="166.2" text-anchor="middle" font-size="9.5" font-weight="700">494</text>
+<text x="774.3" y="394" text-anchor="middle" font-size="9.5" font-weight="600">S7</text>
+<text x="774.3" y="408" text-anchor="middle" font-size="8.5" fill="#1D4ED8">TR</text>
+<rect x="799.7" y="156.6" width="22.8" height="221.4" fill="#1D4ED8" rx="2"/>
+<text x="811.1" y="151.6" text-anchor="middle" font-size="9.5" font-weight="700">529</text>
+<text x="811.1" y="394" text-anchor="middle" font-size="9.5" font-weight="600">S8</text>
+<text x="811.1" y="408" text-anchor="middle" font-size="8.5" fill="#1D4ED8">TR</text>
+<rect x="836.5" y="213.5" width="22.8" height="164.5" fill="#1D4ED8" rx="2"/>
+<text x="848.0" y="208.5" text-anchor="middle" font-size="9.5" font-weight="700">393</text>
+<text x="848.0" y="394" text-anchor="middle" font-size="9.5" font-weight="600">S9</text>
+<text x="848.0" y="408" text-anchor="middle" font-size="8.5" fill="#1D4ED8">TR</text>
+<rect x="873.4" y="256.2" width="22.8" height="121.8" fill="#0D9488" rx="2"/>
+<text x="884.8" y="251.2" text-anchor="middle" font-size="9.5" font-weight="700">291</text>
+<text x="884.8" y="394" text-anchor="middle" font-size="9.5" font-weight="600">S10</text>
+<text x="884.8" y="408" text-anchor="middle" font-size="8.5" fill="#0D9488">VA</text>
+<rect x="910.2" y="270.0" width="22.8" height="108.0" fill="#DC2626" rx="2"/>
+<text x="921.6" y="265.0" text-anchor="middle" font-size="9.5" font-weight="700">258</text>
+<text x="921.6" y="394" text-anchor="middle" font-size="9.5" font-weight="600">S11</text>
+<text x="921.6" y="408" text-anchor="middle" font-size="8.5" fill="#DC2626">TE</text>
+<rect x="340" y="444" width="12" height="12" fill="#1D4ED8"/><text x="358" y="454" font-size="11.5">Train</text>
+<rect x="430" y="444" width="12" height="12" fill="#0D9488"/><text x="448" y="454" font-size="11.5">Validation</text>
+<rect x="545" y="444" width="12" height="12" fill="#DC2626"/><text x="563" y="454" font-size="11.5">Test</text>
+</svg>

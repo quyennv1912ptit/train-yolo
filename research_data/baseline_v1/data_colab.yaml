@@ -1,0 +1,6 @@
+path: /content/datasets/chirla_wisenet_v2/dataset
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: person

@@ -1,0 +1,7 @@
+model_id,combined_map50_95,macro_50_50_map50_95,e2e_mean_ms,e2e_fps,peak_vram_allocated_mb,weights_mb,pareto_combined_vs_latency,dominated_by_combined,pareto_macro_vs_latency,dominated_by_macro,pareto_macro_latency_vram
+B-N,0.565938,0.524228,11.484,87.08,50.84,6.25,False,FT-N,False,FT-N,False
+FT-N,0.628001,0.591733,11.478,87.12,50.82,6.19,True,,True,,True
+B-M,0.714432,0.625292,13.678,73.11,275.23,49.72,True,,True,,True
+FT-M,0.7236,0.650725,14.226,70.29,273.63,49.6,True,,True,,True
+B-X,0.758484,0.651714,18.287,54.68,659.1,130.55,True,,True,,True
+FT-X,0.737334,0.659357,18.352,54.49,660.58,130.37,False,B-X,True,,True

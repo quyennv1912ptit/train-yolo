@@ -1,0 +1,5 @@
+variant_id,model_id,precision,artifact_mb,sha256,export_seconds,tensorrt,num_layers
+FT-M::trt_fp16,FT-M,trt_fp16,155.37,95483f34051e3fdf2315178e057da86b9d809307d73acd9461105792dbd58d3c,168.7,11.5.0.63,220
+FT-M::trt_int8,FT-M,trt_int8,51.908,09c92a4567f71a5b3a3b0455f18a6ed2123bdb485ecfe5df35dfb458c7ba57a1,1562.48,11.5.0.63,197
+FT-X::trt_fp16,FT-X,trt_fp16,286.153,2653b31583d1803580c19cc525d66d97f613ddc23f4c6b82aba372c5bdc534e1,124.74,11.5.0.63,263
+FT-X::trt_int8,FT-X,trt_int8,92.531,b42178d6a24c937c77c0aa0c320d6cda38baa6c61fb10115b231b7f0eddb26f4,3953.09,11.5.0.63,223
